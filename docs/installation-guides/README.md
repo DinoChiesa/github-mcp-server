@@ -7,6 +7,7 @@ This directory contains detailed installation instructions for the GitHub MCP Se
 - **[Claude Applications](install-claude.md)** - Installation guide for Claude Web, Claude Desktop and Claude Code CLI
 - **[Cursor](install-cursor.md)** - Installation guide for Cursor IDE
 - **[Windsurf](install-windsurf.md)** - Installation guide for Windsurf IDE
+- **[Gemini CLI](install-gemini-cli.md)** - Installation guide for Gemini CLI
 
 ## Support by Host Application
 
@@ -22,6 +23,7 @@ This directory contains detailed installation instructions for the GitHub MCP Se
 | Windsurf | ✅ | ✅ PAT + ❌ No OAuth | Docker or Go build, GitHub PAT | Easy |
 | Copilot in Xcode | ✅ | ✅ PAT + ❌ No OAuth | Local: Docker or Go build, GitHub PAT<br>Remote: Copilot for Xcode latest version | Easy |
 | Copilot in Eclipse | ✅ | ✅ PAT + ❌ No OAuth | Local: Docker or Go build, GitHub PAT<br>Remote: TBD | Easy |
+| Gemini CLI | ✅ | ✅ PAT + ❌ No OAuth | Local: Docker or Go build, GitHub PAT<br>Remote: GitHub PAT | Easy |
 
 **Legend:**
 - ✅ = Fully supported
@@ -65,6 +67,7 @@ All installations with Personal Access Tokens (PAT) require:
 
 Optional (depending on installation method):
 - **Docker** (for Docker-based installations): [Download Docker](https://www.docker.com/)
+- **Podman** (if using Podman to run containers): [Download Podman](https://podman.io/get-started)
 - **Go 1.24+** (for building from source): [Install Go](https://go.dev/doc/install)
 
 ## Security Best Practices
